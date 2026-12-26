@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/gear_provider.dart';
 import 'about_screen.dart';
+import 'detail_screen.dart';
+import 'form_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -41,7 +43,6 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       body: Column(
         children: [
-          // Baris Filter Status
           Consumer<GearProvider>(
             builder: (context, provider, _) {
               return Padding(
@@ -62,7 +63,6 @@ class _HomeScreenState extends State<HomeScreen> {
               );
             },
           ),
-          // Daftar Gear dengan kondisi Loading, Error, dan Empty
           Expanded(
             child: Consumer<GearProvider>(
               builder: (context, provider, _) {
@@ -137,7 +137,10 @@ class _HomeScreenState extends State<HomeScreen> {
                               : Colors.green.shade100,
                         ),
                         onTap: () {
-                          // Besok kita sambungkan ke DetailScreen
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (_) => DetailScreen(gear: gear)),
+                          );
                         },
                       ),
                     );
@@ -150,7 +153,10 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () {
-          // Besok kita sambungkan ke FormScreen
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const FormScreen()),
+          );
         },
         icon: const Icon(Icons.add),
         label: const Text('Tambah Gear'),
