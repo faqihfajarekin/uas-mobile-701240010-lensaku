@@ -21,12 +21,10 @@
 
 ---
 
-## Unduh Aplikasi (Release)
+## Unduh Aplikasi & Video Demo
 
-File APK release versi stabil dapat diunduh langsung melalui halaman **GitHub Releases**:
-
-* **[Download LensaKu v1.0.0 (APK)](https://github.com/faqihfajarekin/uas-mobile-701240010-lensaku/releases/tag/v1.0.0)**
-* **Nama file:** `LensaKu_701240010_v1.0.0.apk` (±46,4 MB)
+* **[Download LensaKu v1.0.0 (APK)](https://github.com/faqihfajarekin/uas-mobile-701240010-lensaku/releases/tag/v1.0.0)** (`LensaKu_701240010_v1.0.0.apk`, ±46,4 MB)
+* **[Tonton Video Demo & Penjelasan Kode (Google Drive)](https://drive.google.com/drive/folders/1QoE2yYqqifpM1keQghbS6iHg9WXLKdVM)**
 * **Build System:** Otomatis menggunakan **GitHub Actions** (`.github/workflows/build_apk.yml`)
 
 ---
@@ -62,6 +60,7 @@ File APK release versi stabil dapat diunduh langsung melalui halaman **GitHub Re
 
 * **Bahasa & Framework:** Dart & Flutter
 * **Penyimpanan Lokal:** SQLite (`sqflite`)
+* **State Management:** Provider
 * **Build & CI/CD:** GitHub Actions (kompilasi APK release otomatis di cloud)
 * **Version Control:** Git & GitHub
 * **Editor:** Visual Studio Code
